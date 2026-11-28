@@ -51,6 +51,15 @@ export const isFeatured = (event: ClubEvent) =>
 export const EVENTS: ClubEvent[] = [
   {
     type: "reading-group",
+    speaker: "Dominik Muhle",
+    title: "Visual SLAM – From the Basics to Applications",
+    paper: "https://dominikmuhle.github.io/",
+    date: "2026-12-03",
+    time: "18:00-19:00",
+    room: ROOM_02_13_010,
+  },
+  {
+    type: "reading-group",
     speaker: "Simon Giebenhain",
     title: "A Recent History of 3D Vision Through the Lens of Virtual Avatars",
     paper: "https://lnkd.in/erSRU7Fh",
