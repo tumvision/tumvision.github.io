@@ -1,5 +1,5 @@
 // All club events. Add new talks here - the meetups page sorts them
-// into "upcoming" and "previous" automatically based on the date.
+// into "upcoming" and "previous" automatically based on the date. 
 
 export type EventType = "reading-group" | "kickoff" | "professor-talk";
 
