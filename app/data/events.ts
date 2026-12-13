@@ -51,6 +51,15 @@ export const isFeatured = (event: ClubEvent) =>
 export const EVENTS: ClubEvent[] = [
   {
     type: "reading-group",
+    speaker: "Dominik Schnaus",
+    title: "Shared Geometry As A Rosetta Stone: Cross-Modal Alignment Without Paired Data",
+    paper: "https://dominik-schnaus.github.io/unpaired-rosetta/",
+    date: "2026-12-17",
+    time: "18:00-19:00",
+    room: ROOM_02_13_010,
+  },
+  {
+    type: "reading-group",
     speaker: "Dominik Muhle",
     title: "Visual SLAM – From the Basics to Applications",
     paper: "https://dominikmuhle.github.io/",
